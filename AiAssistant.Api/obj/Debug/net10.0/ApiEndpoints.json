@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "AiAssistant.Api.Controllers.CodeController",
+    "Method": "Explain",
+    "RelativePath": "api/Code/explain",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AiAssistant.Api.Controllers.CodeController\u002BCodeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
